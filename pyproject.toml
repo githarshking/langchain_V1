@@ -1,0 +1,25 @@
+[project]
+name = "langchain-v1"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "langchain>=1.2.7",
+    "langchain-community>=0.4.1",
+    "langchain-google-genai>=4.2.0",
+    "python-dotenv>=1.2.1",
+    "langgraph<1.1.0",
+    "langsmith>=0.5.1",
+    "langchain-tavily>=0.2.17",
+    "langgraph-cli[inmem]>=0.4.12",
+    "langgraph-api>=0.7.21",
+    "langgraph-sdk>=0.3.3",
+    "pypdf>=6.7.0",
+    "pymupdf>=1.26.7",
+    "sentence-transformers>=5.2.2",
+    "faiss-cpu>=1.13.2",
+    "chromadb>=1.5.0",
+    "google-generativeai>=0.2.2",
+    "langchain-google-genai>=4.2.0",
+]
